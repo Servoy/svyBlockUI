@@ -1,6 +1,6 @@
 {
   "name": "@servoy/svyblockui",
-  "version": "2026.9.0",
+  "version": "2026.9.1",
   "dependencies": {
     "@servoy/ng-block-ui": "^5",
     "tslib": "*"
